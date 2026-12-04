@@ -1,8 +1,8 @@
 {
   "info": {
     "_postman_id": "6ef8d7d5-fb88-4ec0-a58a-09c25a052bda",
-    "name": "First API - Users",
-    "description": "Operaciones básicas de usuarios para la API First API.",
+    "name": "learning-spring-boot - Users",
+    "description": "Operaciones CRUD del módulo Users.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -21,7 +21,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": "{{baseUrl}}/user"
+        "url": "{{baseUrl}}/api/v1/users"
       },
       "response": []
     },
@@ -30,7 +30,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": "{{baseUrl}}/user/{{userId}}"
+        "url": "{{baseUrl}}/api/v1/users/{{userId}}"
       },
       "response": []
     },
@@ -46,14 +46,14 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"name\": \"Ana Pérez\",\n  \"email\": \"ana@example.com\"\n}",
+          "raw": "{\n  \"firstName\": \"Ana\",\n  \"lastName\": \"Pérez\",\n  \"email\": \"ana@example.com\",\n  \"active\": true\n}",
           "options": {
             "raw": {
               "language": "json"
             }
           }
         },
-        "url": "{{baseUrl}}/user"
+        "url": "{{baseUrl}}/api/v1/users"
       },
       "response": []
     },
@@ -69,14 +69,14 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"name\": \"Ana Pérez\",\n  \"email\": \"ana.perez@example.com\"\n}",
+          "raw": "{\n  \"firstName\": \"Ana\",\n  \"lastName\": \"Pérez\",\n  \"email\": \"ana.perez@example.com\",\n  \"active\": true\n}",
           "options": {
             "raw": {
               "language": "json"
             }
           }
         },
-        "url": "{{baseUrl}}/user/{{userId}}"
+        "url": "{{baseUrl}}/api/v1/users/{{userId}}"
       },
       "response": []
     },
@@ -85,7 +85,7 @@
       "request": {
         "method": "DELETE",
         "header": [],
-        "url": "{{baseUrl}}/user/{{userId}}"
+        "url": "{{baseUrl}}/api/v1/users/{{userId}}"
       },
       "response": []
     }

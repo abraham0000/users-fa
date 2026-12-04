@@ -1,13 +1,12 @@
-package com.example.firstapi;
+package com.learning.springboot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-
 @SpringBootApplication
-public class FirstApiApplication {
+public class LearningSpringBootApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(FirstApiApplication.class, args);
+        SpringApplication.run(LearningSpringBootApplication.class, args);
     }
 }
